@@ -62,5 +62,38 @@ What I Learned:
 
 \### Task 2: Creative Project - Onitsha Main Market Price Watch
 
-To be added after building...
+Date: Dec 8, 2026
+Task: Build Onitsha Main Market Price Watch website
+
+What I Built:
+- Single-page website in one index.html file
+- Hero: "Know the price before you enter the market"
+- 18 items with name, market section, price in Naira, last updated, Price Up / Down / Stable badge
+- Search bar, Filter by market section: Main Market, Ochanja, Head Bridge, Electronics, Fabric/Textile, Provisions, Building Materials
+- Sort by Lowest Price, Highest Price, Name
+- Favourites saved with localStorage
+- Add Your Price form, Price Alert box
+- Mobile responsive, orange and dark green, Poppins font
+- Upgraded UI v2: sticky blur navbar, gradient hero, 3 stat cards, hover lift cards
+
+Commands Used:
+mkdir MarketWatch
+cd MarketWatch
+openclaw
+git init
+git add .
+git commit -m "Onitsha Main Market Price Watch"
+git push -u origin main
+
+Result:
+- Pushed to: https://github.com/tonyworld-coder/onitsha-market-price-watch
+- 
+- Live Site: https://tonyworld-coder.github.io/onitsha-market-price-watch/
+
+What I Learned:
+- Create folder with mkdir BEFORE cd into it
+- Don't type commands inside OpenClaw TUI, exit first
+- OpenClaw can timeout on long prompts - split into small prompts
+- git remote set-url fixes wrong username
+- 1 project = 1 repo
 
