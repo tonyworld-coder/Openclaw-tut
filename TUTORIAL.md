@@ -1,99 +1,57 @@
-\# OpenClaw Tut - Daily Training Log
+# OpenClaw Training Log — TUTORIAL.md
 
-By Anthony | Trainer: Prof
+My daily log of learning OpenClaw — setup, commands, projects, and problems solved.
 
+---
 
+## Day 1 — Connected OpenAI + Built MarketWatch
 
-\## Day 1 - Dec 8, 2026
+### What I Did
+1. Connected OpenAI key to OpenClaw
+2. Built Onitsha Main Market Price Watch website
 
-\### Task 1: Connect OpenAI API Key to OpenClaw
+### What I Built
+**Onitsha Main Market Price Watch**
+- Helps traders and buyers know prices before entering the market
+- Features: Search, Filter by market section, Sort, Favourites, Add Your Price, Price Alert
+- Prices are sample data for demo
 
+### Commands Used
+- `openclaw` — start OpenClaw
+- `git` / GitHub — push project to GitHub
+- GitHub Pages — publish live site
 
-
-Steps I took:
-
-1\. Opened PowerShell normal (not as administrator)
-
-2\. Ran openclaw onboard
-
-3\. Chose: Ask first - check with me before looking around
-
-4\. Chose: No - I'll configure it manually
-
-5\. Chose: OpenAI
-
-6\. Chose: OpenAI API Key
-
-7\. Pasted company API key (kept private, never shared on GitHub)
-
-8\. Chose: No for memory embeddings
-
-9\. Ran openclaw (not onboard again)
-
-10\. Tested: Asked "what model are you using?"
-
-
-
-Commands Used:
-
-openclaw onboard
-
-openclaw
-
-
-
-Result:
-
-Verified: openai/gpt-6-astra. AI replied correctly.
-
-
-
-What I Learned:
-
-\- OpenClaw needs a provider + API key to work
-
-\- Ask-first mode is safer
-
-\- Onboard is only once, after that just run openclaw
-
-\- Never share API key publicly
-
-
-
-\### Task 2: Creative Project - Onitsha Main Market Price Watch
-
-Date: Dec 8, 2026
-Task: Build Onitsha Main Market Price Watch website
-
-What I Built:
-- Single-page website in one index.html file
-- Hero: "Know the price before you enter the market"
-- 18 items with name, market section, price in Naira, last updated, Price Up / Down / Stable badge
-- Search bar, Filter by market section: Main Market, Ochanja, Head Bridge, Electronics, Fabric/Textile, Provisions, Building Materials
-- Sort by Lowest Price, Highest Price, Name
-- Favourites saved with localStorage
-- Add Your Price form, Price Alert box
-- Mobile responsive, orange and dark green, Poppins font
-- Upgraded UI v2: sticky blur navbar, gradient hero, 3 stat cards, hover lift cards
-
-Commands Used:
-mkdir MarketWatch
-cd MarketWatch
-openclaw
-git init
-git add .
-git commit -m "Onitsha Main Market Price Watch"
-git push -u origin main
-
-Result:
-- Pushed to: https://github.com/tonyworld-coder/onitsha-market-price-watch
-- 
+### Result
+- GitHub: https://github.com/tonyworld-coder/onitsha-market-price-watch
 - Live Site: https://tonyworld-coder.github.io/onitsha-market-price-watch/
 
-What I Learned:
-- Create folder with mkdir BEFORE cd into it
-- Don't type commands inside OpenClaw TUI, exit first
-- OpenClaw can timeout on long prompts - split into small prompts
-- git remote set-url fixes wrong username
-- 1 project = 1 repo
+### What I Learned
+- How to connect OpenAI key to OpenClaw
+- How to build a real website with HTML/CSS/JS
+- How to push to GitHub and publish with GitHub Pages
 
+---
+
+## Day 2 — Connected Telegram Bot to OpenClaw
+
+### What I Did
+Connected my OpenClaw agent to Telegram so I can chat with it from my phone.
+
+### Steps
+1. Opened Telegram, searched for @BotFather (with blue tick)
+2. Sent `/newbot` to BotFather
+3. Bot name: `TonyClaw Bot`
+4. Bot username: `tonyworld_claw_bot`
+5. Bot link: https://t.me/tonyworld_claw_bot
+6. Copied botToken from BotFather and kept it secure
+
+### Commands Used
+- Opened config file: `notepad $env:USERPROFILE\.openclaw\openclaw.json`
+- Added to openclaw.json:
+```json
+"channels": {
+  "telegram": {
+    "enabled": true,
+    "botToken": "PASTE_YOUR_TOKEN_HERE"
+  }
+}
